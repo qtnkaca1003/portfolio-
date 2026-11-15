@@ -197,10 +197,17 @@ const en: Copy = {
         ],
       },
       "Remote Work Cloud": {
-        title: "Tracks a remote team",
-        summary: "Remote workforce management, with reusable Vue 3 and Nuxt 3 screens.",
+        title: "Manages remote talent",
+        summary:
+          "A talent-management system for remote teams. Contracts, schedules, results, and reviews sit in one place, and AI shows each person's strengths and the shape of the whole organization.",
         points: [
-          "Built responsive screens and reusable components for workforce features.",
+          "Personality diagnosis, team management, pay and reviews, and engagement surveys.",
+          "Workload tracking, HR and labor links, hiring support, and rollout support.",
+          "Organization chart, internal votes, a suggestion box, and an internal wiki.",
+          "Leaders see each remote worker and the company trend, then get actions for one person or the whole company.",
+          "Replaces slow status checks and spreadsheet tracking with one system.",
+          "Light is ¥50,000 a month for up to 100 people. Enterprise is ¥150,000 for up to 1,000. Premium is ¥250,000 and includes ChatGPT-4.",
+          "Built responsive Vue 3 and Nuxt 3 screens the team can reuse.",
           "Integrated the REST API through Axios with the backend team.",
         ],
       },
@@ -341,10 +348,17 @@ const vi: Copy = {
         ],
       },
       "Remote Work Cloud": {
-        title: "Theo dõi nhóm làm từ xa",
-        summary: "Quản lý nhân sự làm từ xa, với các màn hình Vue 3 và Nuxt 3 dùng lại được.",
+        title: "Quản lý nhân tài remote",
+        summary:
+          "Hệ thống quản lý nhân tài cho nhóm làm từ xa. Hợp đồng, lịch, thành tích và đánh giá nằm trong một chỗ. AI chỉ ra điểm mạnh của từng người và xu hướng của cả tổ chức.",
         points: [
-          "Xây màn hình responsive và component dùng lại cho các tính năng nhân sự.",
+          "Chẩn đoán tính cách, quản lý team, lương thưởng và đánh giá, khảo sát gắn kết.",
+          "Theo dõi tình trạng làm việc, kết nối nhân sự và lao vụ, hỗ trợ tuyển dụng và hỗ trợ triển khai.",
+          "Sơ đồ tổ chức, bỏ phiếu, hòm thư góp ý và wiki nội bộ.",
+          "Ban lãnh đạo thấy từng người remote và xu hướng cả công ty, rồi nhận gợi ý xử lý theo người hoặc theo toàn công ty.",
+          "Gom việc kiểm tra tình hình và quản lý bằng spreadsheet vào một hệ thống.",
+          "Gói Light 5 vạn yên/tháng cho tối đa 100 người. Enterprise 15 vạn yên cho 1.000 người. Premium 25 vạn yên và có ChatGPT-4.",
+          "Xây màn hình responsive và component Vue 3, Nuxt 3 dùng lại được.",
           "Nối REST API qua Axios cùng nhóm backend.",
         ],
       },
