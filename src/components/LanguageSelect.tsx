@@ -24,7 +24,7 @@ const LanguageSelect = ({ className = "" }: LanguageSelectProps) => {
         value={locale}
         onChange={handleChange}
         aria-label={copy.lang}
-        className="cursor-pointer border-none bg-transparent font-display text-[13px] font-medium text-inherit outline-none"
+        className="cursor-pointer border-none bg-transparent py-0 font-display text-[13px] font-medium leading-none text-inherit outline-none"
       >
         <option value="en">English</option>
         <option value="vi">Tiếng Việt</option>

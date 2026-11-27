@@ -21,18 +21,16 @@ const Topbar = ({ active, isOpen, onToggle, onSelect }: TopbarProps) => {
 
   return (
     <div className="min-[1200px]:hidden">
-      <div className="fixed inset-x-0 top-0 z-30 flex h-16 items-center justify-between bg-side px-5">
-        <a href="#home" className="font-logo text-2xl font-black tracking-[4px] text-ink no-underline" onClick={(event) => handleSelect(event, "home")}>
+      <div className="fixed inset-x-0 top-0 z-30 flex h-16 items-center justify-between bg-side px-5 max-[360px]:px-3">
+        <a href="#home" className="font-logo text-2xl font-black tracking-[4px] text-ink no-underline max-[360px]:text-xl max-[360px]:tracking-[1px]" onClick={(event) => handleSelect(event, "home")}>
           NHAN
         </a>
-        <div className="flex items-center gap-4">
-          <div className="flex flex-col items-end gap-1">
-            <ThemeToggle />
-            <LanguageSelect />
-          </div>
+        <div className="flex items-center gap-3 whitespace-nowrap max-[360px]:gap-1.5">
+          <ThemeToggle />
+          <LanguageSelect />
           <button
             type="button"
-            className="grid h-11 w-11 place-items-center text-ink"
+            className="grid h-11 w-11 shrink-0 place-items-center text-ink"
             aria-expanded={isOpen}
             aria-controls="mobile-nav"
             aria-label={isOpen ? copy.menuClose : copy.menuOpen}
